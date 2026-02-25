@@ -2,7 +2,6 @@ import React, { useEffect, useState } from 'react';
 import { motion, useReducedMotion } from 'framer-motion';
 import { FiMapPin, FiGithub, FiLinkedin, FiMail } from 'react-icons/fi';
 import AnimatedButton from './AnimatedButton.jsx';
-import GlassCard from './GlassCard.jsx';
 import { portfolioData } from '../data/portfolioData.js';
 
 /**
@@ -196,53 +195,6 @@ const Hero = () => {
               })}
             </div>
           </motion.div>
-        </div>
-
-        <div className="hidden flex-1 md:block">
-          <GlassCard className="relative h-[320px] w-full max-w-sm overflow-hidden bg-surface/90 p-6">
-            <div className="pointer-events-none absolute inset-0">
-              <div className="animate-float-slow absolute -left-10 top-8 h-40 w-40 rounded-full bg-primary/40 blur-3xl" />
-              <div className="animate-float-slow absolute right-[-40px] top-1/3 h-56 w-56 rounded-full bg-secondary/30 blur-3xl" />
-              <div className="absolute inset-4 rounded-3xl border border-dashed border-borderSubtle/70" />
-            </div>
-            <div className="relative flex h-full flex-col justify-between">
-              <div className="space-y-3">
-                <p className="text-xs font-medium uppercase tracking-[0.26em] text-textMuted">
-                  {hero.profileCard.title}
-                </p>
-                <p className="font-display text-xl font-semibold text-textPrimary">
-                  {meta.name}
-                </p>
-                <p className="text-xs text-textMuted">{meta.location}</p>
-              </div>
-              <div className="grid grid-cols-2 gap-3 text-xs text-textMuted">
-                <div className="rounded-xl bg-surface/70 p-3">
-                  <p className="text-[0.65rem] uppercase tracking-[0.26em] text-primary">
-                    {hero.profileCard.focusLabel}
-                  </p>
-                  <p className="mt-1 text-textPrimary">
-                    {hero.titles[1]}
-                  </p>
-                </div>
-                <div className="rounded-xl bg-surface/70 p-3">
-                  <p className="text-[0.65rem] uppercase tracking-[0.26em] text-secondary">
-                    {hero.profileCard.interestLabel}
-                  </p>
-                  <p className="mt-1 text-textPrimary">
-                    {hero.titles[2]}
-                  </p>
-                </div>
-                <div className="col-span-2 rounded-xl bg-surface/80 p-3">
-                  <p className="text-[0.65rem] uppercase tracking-[0.26em] text-textMuted">
-                    {hero.profileCard.missionLabel}
-                  </p>
-                  <p className="mt-1 text-xs text-textPrimary">
-                    {hero.tagline}
-                  </p>
-                </div>
-              </div>
-            </div>
-          </GlassCard>
         </div>
       </div>
     </section>
